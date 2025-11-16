@@ -1,0 +1,7 @@
+{
+  "name": "Copy of 나노 바나나 가상 착용",
+  "description": "A virtual try-on application using Gemini's nano-banana model. Users can upload a portrait and drag-and-drop clothing and accessories onto the image to see a realistic, AI-generated result.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
